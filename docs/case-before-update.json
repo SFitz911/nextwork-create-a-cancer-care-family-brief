@@ -1,0 +1,33 @@
+{
+ "person": "Riley (fictional)",
+ "purpose": "Give Riley's two adult kids one page they can read before appointments, so nobody repeats a rumour as a fact.",
+ "appointment": {"date": "2027-01-14", "with": "thoracic oncology clinic (fictional)", "city": "Houston, Texas"},
+ "findings": [
+  {"text": "Lung adenocarcinoma, left upper lobe", "level": "confirmed", "source": "core biopsy pathology"},
+  {"text": "PD-L1 tumour proportion score 60%", "level": "confirmed", "source": "pathology add-on"},
+  {"text": "4 mm adrenal nodule on PET-CT, called indeterminate", "level": "suspicious", "source": "PET-CT report; not confirmed as spread"},
+  {"text": "Stage", "level": "unresolved", "source": "the clinic has not assigned one; it depends on the adrenal nodule"},
+  {"text": "EGFR mutation testing", "level": "pending", "source": "sent out, result not back"},
+  {"text": "ALK rearrangement testing", "level": "pending", "source": "sent out, result not back"},
+  {"text": "Brain MRI", "level": "pending", "source": "ordered, not yet done"}
+ ],
+ "terms": {
+  "adenocarcinoma": "a cancer that starts in gland-type cells; it's the most common kind of lung cancer",
+  "PD-L1": "a protein on some cancer cells; a high score can make immune-based drugs more likely to help",
+  "indeterminate": "the scan can't tell whether this spot is harmless or cancer",
+  "EGFR / ALK": "gene changes some lung cancers carry; if present, there are targeted pills aimed at them",
+  "staging": "how far the cancer has spread; doctors set it after all the scans and tests are in"
+ },
+ "next_actions": [
+  "Ask the clinic whether the EGFR and ALK results will be back before 14 January",
+  "Get a copy of the PET-CT report and bring it to the appointment",
+  "Pick one person to take notes at the appointment"
+ ],
+ "questions": [
+  "What do you recommend for me right now, and what would change that?",
+  "Do you need to check the adrenal spot before deciding on treatment, and how?",
+  "If the gene results come back positive, how would my options change?",
+  "What are the main side effects I should plan around at home and at work?",
+  "How soon do we need to decide, and who do we call with questions before then?"
+ ]
+}

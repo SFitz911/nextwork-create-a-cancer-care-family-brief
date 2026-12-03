@@ -1,0 +1,7 @@
+$ python3 -m py_compile tools/*.py && python3 tools/brief.py --trials docs/trials.json --out /tmp/brief-check.md && diff -q /tmp/brief-check.md Brief.md && python3 -c "import json;t=json.load(open('docs/trials.json'));assert 3<=len(t['trials'])<=5 and len(t['second_opinions'])<=3 and all(x['eligibility'].startswith('unknown') for x in t['trials']);c=json.load(open('case/case.json'));assert len(c['care_log'])==1 and not any('stage' in f['text'].lower() and f['level']=='confirmed' for f in c['findings']);b=open('Brief.md').read();assert all(h in b for h in ['## Confirmed','## Suspicious, not confirmed','## Pending','## Care log']);print('trials',len(t['trials']),'found',t['found_with_local_site'])" && ! python3 tools/apply_update.py case/update-2027-01-14.json 2>/dev/null && rm /tmp/brief-check.md && echo BRIEF OK
+
+wrote /tmp/brief-check.md: limits OK
+trials 5 found 37
+BRIEF OK
+
+[exit code 0]

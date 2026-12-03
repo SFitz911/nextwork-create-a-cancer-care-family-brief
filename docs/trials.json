@@ -1,0 +1,52 @@
+{
+ "queried": "2026-12-03",
+ "query": "recruiting 'non-small cell lung cancer' trials with a site in Houston, Texas",
+ "found_with_local_site": 37,
+ "trials": [
+  {
+   "nct": "NCT06767514",
+   "title": "Clinical Study of Ivonescimab for First-line Treatment of Metastatic NSCLC Patients With High PD-L1",
+   "phase": "Phase 3",
+   "site": "Clinical Study Site",
+   "eligibility": "unknown: the trial site or care team must confirm",
+   "why": "high PD-L1 fits the confirmed 60% score; for cancer that has spread; the adrenal spot is not confirmed as spread"
+  },
+  {
+   "nct": "NCT05467748",
+   "title": "EZH2 Inhibitor, Tulmimetostat, and PD-1 Blockade for Treatment of Advanced Non-small Cell Lung Cancer",
+   "phase": "Phase 1, Phase 2",
+   "site": "Michael E. DeBakey VA Medical Center, Houston, TX",
+   "eligibility": "unknown: the trial site or care team must confirm",
+   "why": "general trial for this diagnosis with a local site"
+  },
+  {
+   "nct": "NCT06907615",
+   "title": "A Phase II Clinical Study to Evaluate HLX43 in Subjects With Advanced Non-small Cell Lung Cancer (NSCLC)",
+   "phase": "Phase 2",
+   "site": "MD Anderson Cancer Hospital",
+   "eligibility": "unknown: the trial site or care team must confirm",
+   "why": "general trial for this diagnosis with a local site"
+  },
+  {
+   "nct": "NCT06242470",
+   "title": "A Study of MGC026 in Participants With Advanced Solid Tumors",
+   "phase": "Phase 1",
+   "site": "The University of Texas MD Anderson Cancer Center",
+   "eligibility": "unknown: the trial site or care team must confirm",
+   "why": "general trial for this diagnosis with a local site"
+  },
+  {
+   "nct": "NCT02984761",
+   "title": "Veterans Affairs Lung Cancer Surgery Or Stereotactic Radiotherapy",
+   "phase": "NA",
+   "site": "Michael E. DeBakey VA Medical Center, Houston, TX",
+   "eligibility": "unknown: the trial site or care team must confirm",
+   "why": "general trial for this diagnosis with a local site"
+  }
+ ],
+ "second_opinions": [
+  "A second NCI-designated comprehensive cancer centre in the same city (ask the clinic for a pathology re-read as part of it)",
+  "A thoracic tumour board review at the current hospital, if it runs one",
+  "A virtual second opinion from a different NCI-designated centre, using the existing scans and slides"
+ ]
+}

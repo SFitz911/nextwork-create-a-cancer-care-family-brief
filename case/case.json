@@ -1,0 +1,74 @@
+{
+ "person": "Riley (fictional)",
+ "purpose": "Give Riley's two adult kids one page they can read before appointments, so nobody repeats a rumour as a fact.",
+ "appointment": {
+  "date": "2027-01-28",
+  "with": "thoracic oncology clinic (fictional)",
+  "city": "Houston, Texas"
+ },
+ "findings": [
+  {
+   "text": "Lung adenocarcinoma, left upper lobe",
+   "level": "confirmed",
+   "source": "core biopsy pathology"
+  },
+  {
+   "text": "PD-L1 tumour proportion score 60%",
+   "level": "confirmed",
+   "source": "pathology add-on"
+  },
+  {
+   "text": "4 mm adrenal nodule on PET-CT, called indeterminate",
+   "level": "suspicious",
+   "source": "PET-CT report; not confirmed as spread"
+  },
+  {
+   "text": "Stage",
+   "level": "unresolved",
+   "source": "the clinic has not assigned one; it depends on the adrenal nodule"
+  },
+  {
+   "text": "EGFR mutation testing",
+   "level": "confirmed",
+   "source": "negative, per the 14 Jan appointment"
+  },
+  {
+   "text": "ALK rearrangement testing",
+   "level": "confirmed",
+   "source": "negative, per the 14 Jan appointment"
+  },
+  {
+   "text": "Brain MRI",
+   "level": "confirmed",
+   "source": "no spread seen, per the 14 Jan appointment"
+  },
+  {
+   "text": "Adrenal biopsy",
+   "level": "pending",
+   "source": "booked by the clinic to settle the adrenal spot"
+  }
+ ],
+ "terms": {
+  "adenocarcinoma": "a cancer that starts in gland-type cells; it's the most common kind of lung cancer",
+  "PD-L1": "a protein on some cancer cells; a high score can make immune-based drugs more likely to help",
+  "indeterminate": "the scan can't tell whether this spot is harmless or cancer",
+  "EGFR / ALK": "gene changes some lung cancers carry; if present, there are targeted pills aimed at them",
+  "staging": "how far the cancer has spread; doctors set it after all the scans and tests are in"
+ },
+ "next_actions": [
+  "Confirm the adrenal biopsy date and any prep (fasting, blood thinners)",
+  "Ask whether the trial list changes now that EGFR and ALK are negative",
+  "Keep one person on notes for 28 January"
+ ],
+ "questions": [
+  "What would the biopsy result change in the plan?",
+  "If the adrenal spot is benign, what stage would that make it and what would you recommend?",
+  "Are any of the trials on our list worth asking about now?"
+ ],
+ "care_log": [
+  {
+   "date": "2027-01-14",
+   "entry": "Mock appointment (fictional). EGFR and ALK came back negative, and the brain MRI was clear. The team wants an adrenal biopsy before they set a stage. Next visit 28 January."
+  }
+ ]
+}
